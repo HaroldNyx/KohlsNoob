@@ -1,9 +1,7 @@
-<img align="right" height="512" src="https://static.wikia.nocookie.net/kohls-admin-house6519/images/e/ea/%22KohlsNoob%22_GUI.png/revision/latest?cb=20261030012442g" alt="App Icon">
-
 # <img src="https://raw.githubusercontent.com/HaroldNyx/KohlsNoob/refs/heads/main/assets/logo.png" width="32" height="32" alt="Project Icon"> KohlsNoob
 
 "KohlsNoob" is the primary exploit/cheat GUI used in Kohls Admin House X, created by HaroldNyx. It is a 3rd party Roblox script listed the Roblox script hub website "ScriptBlox" It is one of the most powerful and successful community-uploaded scripts associated Kohls Admin House, as it has gone unpatched for many months, and is extremely popular amongst the playerbase.
-
+<img align="right" height="400" src="https://static.wikia.nocookie.net/kohls-admin-house6519/images/e/ea/%22KohlsNoob%22_GUI.png/revision/latest?cb=20261030012442g" alt="App Icon">
 It grants the user many "exclusive" commands that give them an unfair advantage against other players within the server. The most notable command is the ">ban [Player]" command, which hyperflings or "crashes" the targets game when executed.
 
 ## Features
