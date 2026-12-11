@@ -5,6 +5,7 @@
 It grants the user many "exclusive" commands that give them an unfair advantage against other players within the server. The most notable command is the ">ban [Player]" command, which hyperflings or "crashes" the targets game when executed.
 
 <img align="right" height="400" src="https://static.wikia.nocookie.net/kohls-admin-house6519/images/e/ea/%22KohlsNoob%22_GUI.png/revision/latest?cb=20261030012442g" alt="A screenshot of the KohlsNoob GUI as seen in-game, upon executing.">
+<br clear="all" />
 
 ## Features
 
