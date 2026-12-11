@@ -7,6 +7,7 @@
 It grants the user many "exclusive" commands that give them an unfair advantage against other players within the server. The most notable command is the ">ban [Player]" command, which hyperflings or "crashes" the targets game when executed.
 
 <br>
+<br>
 
 ## Features
 
