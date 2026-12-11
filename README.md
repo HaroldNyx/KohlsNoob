@@ -1,14 +1,17 @@
-[![Reviewed on ScriptBlox](https://scriptblox.com/badge/Kohls-Admin-House-X-KohlsNoob-229251)](https://scriptblox.com/script/Kohls-Admin-House-X-KohlsNoob-229251)
-# Disclaimer
+# KohlsNoob
 
-This project contains obfuscated Lua code intended for use with
-"Roblox: Kohl's Admin House X."
+"KohlsNoob" is the primary exploit/cheat GUI used in Kohls Admin House X, created by HaroldNyx. It is a 3rd party Roblox script listed the Roblox script hub website "ScriptBlox" It is one of the most powerful and successful community-uploaded scripts associated Kohls Admin House, as it has gone unpatched for many months, and is extremely popular amongst the playerbase.
 
-The source is obfuscated to protect the author's intellectual
-property. The repository is not intended to distribute malware,
-damage systems, or facilitate unauthorized access to infrastructure.
+It grants the user many "exclusive" commands that give them an unfair advantage against other players within the server. The most notable command is the ">ban [Player]" command, which hyperflings or "crashes" the targets game when executed.
 
-For legitimate moderation, security, or abuse-related inquiries
-regarding the original source code, contact:
+## Features
 
-Discord: harold2701
+- abuse 
+- destroy game 
+- fun commands 
+- troll 
+- self protection 
+- perm admin 
+- anti abuse
+
+![KohlsNoob GUI](https://static.wikia.nocookie.net/kohls-admin-house6519/images/e/ea/%22KohlsNoob%22_GUI.png/revision/latest?cb=20261030012442)
