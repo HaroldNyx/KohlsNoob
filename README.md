@@ -19,4 +19,4 @@ It grants the user many "exclusive" commands that give them an unfair advantage 
 ```lua
 loadstring(game:HttpGet("https://raw.githubusercontent.com/HaroldNyx/KohlsNoob/main/release.lua"))()
 ```
-##### KohlsNoob loadstring code
+<small>KohlsNoob loadstring code</small>
