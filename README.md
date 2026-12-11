@@ -5,7 +5,7 @@
 
 It grants the user many "exclusive" commands that give them an unfair advantage against other players within the server. The most notable command is the ">ban [Player]" command, which hyperflings or "crashes" the targets game when executed.
 
-[![Kohls Admin House X](https://tr.rbxcdn.com/180DAY-6f66a9eb9baeeb3d19f9e1cfb25ff0d2/256/256/Image/Webp/noFilter)](https://www.roblox.com/games/14747334292))
+[🔗 Kohls Admin House X](https://www.roblox.com/games/14747334292)
 
 ## Features
 
