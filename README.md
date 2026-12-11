@@ -15,7 +15,9 @@ It grants the user many "exclusive" commands that give them an unfair advantage 
 - anti abuse
 
 ## Script
-```loadstring(game:HttpGet("https://raw.githubusercontent.com/HaroldNyx/KohlsNoob/in/rmaelease.lua"))()```
-KohlsNoob loadstring code
+```lua
+loadstring(game:HttpGet("https://raw.githubusercontent.com/HaroldNyx/KohlsNoob/in/rmaelease.lua"))()
+```
+<small>KohlsNoob loadstring code</small>
 
 <img src="https://static.wikia.nocookie.net/kohls-admin-house6519/images/e/ea/%22KohlsNoob%22_GUI.png/revision/latest?cb=20261030012442" alt="KohlsNoob GUI" width="400">
