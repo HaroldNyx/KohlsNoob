@@ -1,4 +1,4 @@
--- KohlsNoob v3
+-- KohlsNoob v3.0 DEV
 -- Made by HaroldNyx and gamingkhoaito129
 -- released @ Sep 23 2026
 -- last updated @ Dec 11 2026
